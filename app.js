@@ -4,7 +4,7 @@ import { Chess } from "https://cdn.jsdelivr.net/npm/chess.js@1.4.0/+esm";
 /* ========================= CONFIG ========================= */
 
 const CONFIG = {
-  engineURL: "https://cdn.jsdelivr.net/npm/stockfish@19.0.2/bin/stockfish-19-asm.js",
+  engineURL: "https://unpkg.com/stockfish@19.0.2/bin/stockfish-19-asm.js",
   depth: 10,
   multipv: 8,
   timeout: 90000,
